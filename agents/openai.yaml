@@ -1,4 +1,4 @@
 interface:
   display_name: "Gen Box Image"
-  short_description: "Generate buildable product image sets"
-  default_prompt: "Use $gen-box-skill to design buildable cardboard products and create the five-image asset set with detail.md."
+  short_description: "Generate material-specific product sets"
+  default_prompt: "Use $gen-box-skill to design material-specific buildable products under product/material folders with analytics.md, CNC handoff, and six image assets."
